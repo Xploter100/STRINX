@@ -1,0 +1,24 @@
+name: STRINX
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configurar (CMake, x64)
+        run: cmake -B build -A x64
+
+      - name: Compilar (Release)
+        run: cmake --build build --config Release --target STRINX_VST3 --parallel
+
+      - name: Subir VST3
+        uses: actions/upload-artifact@v4
+        with:
+          name: STRINX
+          path: build/STRINX_artefacts/Release/VST3/STRINX.vst3
