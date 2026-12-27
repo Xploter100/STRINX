@@ -1,0 +1,173 @@
+{
+ "violin": {
+  "sampleRate": 44100,
+  "notes": [
+   {
+    "file": "violin_0.flac",
+    "f0": 196.016,
+    "midi": 55,
+    "length": 83576,
+    "loopStart": 32115,
+    "loopEnd": 80930,
+    "xfade": 2205,
+    "loopCorr": 0.96,
+    "rho": 0.961,
+    "gainNorm": 0.3432,
+    "attackSamples": 16984
+   },
+   {
+    "file": "violin_1.flac",
+    "f0": 293.028,
+    "midi": 62,
+    "length": 79409,
+    "loopStart": 34247,
+    "loopEnd": 76763,
+    "xfade": 2205,
+    "loopCorr": 0.9,
+    "rho": 0.9,
+    "gainNorm": 0.3356,
+    "attackSamples": 10264
+   },
+   {
+    "file": "violin_2.flac",
+    "f0": 440.5,
+    "midi": 69,
+    "length": 81227,
+    "loopStart": 41978,
+    "loopEnd": 78581,
+    "xfade": 2205,
+    "loopCorr": 0.98,
+    "rho": 0.98,
+    "gainNorm": 0.4128,
+    "attackSamples": 11061
+   },
+   {
+    "file": "violin_3.flac",
+    "f0": 660.618,
+    "midi": 76,
+    "length": 82032,
+    "loopStart": 18570,
+    "loopEnd": 79386,
+    "xfade": 2205,
+    "loopCorr": 0.857,
+    "rho": 0.87,
+    "gainNorm": 0.4062,
+    "attackSamples": 9151
+   }
+  ]
+ },
+ "viola": {
+  "sampleRate": 48000,
+  "notes": [
+   {
+    "file": "viola_0.flac",
+    "f0": 130.853,
+    "midi": 48,
+    "length": 69170,
+    "loopStart": 47248,
+    "loopEnd": 66290,
+    "xfade": 2400,
+    "loopCorr": 0.947,
+    "rho": 0.947,
+    "gainNorm": 0.3591,
+    "attackSamples": 14168
+   },
+   {
+    "file": "viola_1.flac",
+    "f0": 195.908,
+    "midi": 55,
+    "length": 76182,
+    "loopStart": 34713,
+    "loopEnd": 73302,
+    "xfade": 2400,
+    "loopCorr": 0.959,
+    "rho": 0.959,
+    "gainNorm": 0.393,
+    "attackSamples": 20953
+   },
+   {
+    "file": "viola_2.flac",
+    "f0": 293.24,
+    "midi": 62,
+    "length": 74789,
+    "loopStart": 32281,
+    "loopEnd": 71909,
+    "xfade": 2400,
+    "loopCorr": 0.961,
+    "rho": 0.962,
+    "gainNorm": 0.4364,
+    "attackSamples": 22396
+   },
+   {
+    "file": "viola_3.flac",
+    "f0": 439.843,
+    "midi": 69,
+    "length": 87924,
+    "loopStart": 23080,
+    "loopEnd": 85044,
+    "xfade": 2400,
+    "loopCorr": 0.829,
+    "rho": 0.845,
+    "gainNorm": 0.4223,
+    "attackSamples": 12412
+   }
+  ]
+ },
+ "cello": {
+  "sampleRate": 48000,
+  "notes": [
+   {
+    "file": "cello_0.flac",
+    "f0": 65.175,
+    "midi": 36,
+    "length": 86149,
+    "loopStart": 28032,
+    "loopEnd": 83269,
+    "xfade": 2400,
+    "loopCorr": 0.981,
+    "rho": 0.983,
+    "gainNorm": 0.3077,
+    "attackSamples": 21060
+   },
+   {
+    "file": "cello_1.flac",
+    "f0": 97.654,
+    "midi": 43,
+    "length": 90905,
+    "loopStart": 31967,
+    "loopEnd": 88025,
+    "xfade": 2400,
+    "loopCorr": 0.969,
+    "rho": 0.979,
+    "gainNorm": 0.313,
+    "attackSamples": 22082
+   },
+   {
+    "file": "cello_2.flac",
+    "f0": 146.997,
+    "midi": 50,
+    "length": 90665,
+    "loopStart": 29008,
+    "loopEnd": 87785,
+    "xfade": 2400,
+    "loopCorr": 0.971,
+    "rho": 0.971,
+    "gainNorm": 0.3057,
+    "attackSamples": 12724
+   },
+   {
+    "file": "cello_3.flac",
+    "f0": 220.202,
+    "midi": 57,
+    "length": 86405,
+    "loopStart": 28165,
+    "loopEnd": 83525,
+    "xfade": 2400,
+    "loopCorr": 0.915,
+    "rho": 0.915,
+    "gainNorm": 0.3775,
+    "attackSamples": 18433
+   }
+  ]
+ }
+}
